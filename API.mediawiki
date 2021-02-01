@@ -13,4 +13,24 @@ List of all available APIs:
 |Item
 |/api/item/{column}/{value}
 |String, String/int
+|-
+|Translation
+|/api/translation/{name}
+|String
+|-
+|Dungeons
+|/api/dungeons
+| -- 
+|-
+|Assemble
+|/api/assemble/{name}
+|String
+|-
+|Assemble
+|/api/assemble/{column}/{value}
+|String, String/int
+|-
+|Assemble Parts
+|/api/assembleParts/{column}/{name}
+|String, String
 |}
