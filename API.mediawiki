@@ -3,34 +3,42 @@ List of all available APIs:
 {| width="100%"
 |-
 | width="20%" |Type
-| width="60%" |Api
+| width="40%" |Api
 | width="20%" |Value
+| width="20%" |Returns
 |-
 |Item
 |/api/item/{id}
 |int
+|Obj
 |-
 |Item
 |/api/item/{column}/{value}
 |String, String/int
+|List
 |-
 |Translation
 |/api/translation/{name}
 |String
+|Obj
 |-
 |Dungeons
 |/api/dungeons
 | -- 
+|List
 |-
 |Assemble
 |/api/assemble/{name}
 |String
+|Obj
 |-
 |Assemble
 |/api/assemble/{column}/{value}
 |String, String/int
+|List
 |-
 |Assemble Parts
 |/api/assembleParts/{column}/{name}
 |String, String
+|List
 |}
