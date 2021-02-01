@@ -9,4 +9,8 @@ List of all available APIs:
 |Item
 |/api/item/{id}
 |int
+|-
+|Item
+|/api/item/{column}/{value}
+|String, String/int
 |}
