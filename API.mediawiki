@@ -73,4 +73,9 @@ List of all available APIs:
 |/api/toypet/merchant/{name}
 |String
 |Obj
+|-
+|Toypet
+|/api/toypet/looting/{name}
+|String
+|Obj
 |}
