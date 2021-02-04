@@ -62,4 +62,15 @@ List of all available APIs:
 |/api/familiar/{column}/{value}
 |String, String/Int
 |List
+
+|-
+|Toypet
+|/api/toypet/warehouse/{name}
+|String
+|Obj
+|-
+|Toypet
+|/api/toypet/merchant/{name}
+|String
+|Obj
 |}
