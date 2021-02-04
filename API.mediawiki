@@ -51,4 +51,15 @@ List of all available APIs:
 |/api/recipe/{column}/{value}
 |String, String/Int
 |List
+
+|-
+|Familiar
+|/api/familiar/{id}
+|Int
+|Obj
+|-
+|Familiar
+|/api/familiar/{column}/{value}
+|String, String/Int
+|List
 |}
