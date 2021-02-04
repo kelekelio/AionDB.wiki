@@ -41,4 +41,14 @@ List of all available APIs:
 |/api/assembleParts/{column}/{name}
 |String, String
 |List
+|-
+|Recipes
+|/api/recipe/{name}
+|String
+|Obj
+|-
+|Recipes
+|/api/recipe/{column}/{value}
+|String, String/Int
+|List
 |}
